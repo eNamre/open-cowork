@@ -81,6 +81,7 @@
   "language": {
     "english": "English",
     "chinese": "Chinese",
+    "russian": "Русский",
     "selectLanguage": "Select Language",
     "currentLanguage": "Current language"
   },
